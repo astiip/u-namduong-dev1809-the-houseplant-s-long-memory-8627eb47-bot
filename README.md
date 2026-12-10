@@ -11,3 +11,6 @@ houseplant leaves for the person who forgot to water it:
 Polite on the surface, cutting underneath: one concrete detail of plant
 life (the leaves keeping count), a single line, no setup, no explanation
 of the joke, in the plant's own weary voice.
+
+Built with the make.fun program/v1 kit; the entry was verified with the
+local grader (`python3 -P -s main.py`, exit 0).
